@@ -1,40 +1,33 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Outfit } from "next/font/google";
+import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const playfair = Playfair_Display({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  variable: "--font-playfair",
+  variable: "--font-cormorant",
   display: "swap",
-  weight: ["400", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const outfit = Outfit({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-outfit",
+  variable: "--font-dm-sans",
   display: "swap",
   weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Bolos Accounting | Toronto Accounting & Bookkeeping Services",
+  title: "Bolos Accounting | Toronto Bookkeeping & Tax Services",
   description:
-    "Bolos Accounting has been providing expert bookkeeping and tax services to small and medium-sized businesses in Ontario and Alberta since 2007. Located in Toronto.",
+    "Bolos Accounting provides expert bookkeeping and tax services for small and medium-sized businesses across Ontario and Alberta since 2007.",
   keywords: [
     "Toronto accounting",
     "bookkeeping Toronto",
     "tax returns Ontario",
     "T1 T2 tax",
     "WSIB",
-    "GST payroll",
-    "small business accounting",
+    "small business accounting Canada",
   ],
-  openGraph: {
-    title: "Bolos Accounting | Toronto Accounting & Bookkeeping Services",
-    description:
-      "Expert bookkeeping and tax services for small and medium-sized businesses in Ontario and Alberta since 2007.",
-    type: "website",
-  },
 };
 
 export default function RootLayout({
@@ -43,10 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      className={`${playfair.variable} ${outfit.variable}`}
-    >
+    <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
       <body className="antialiased">{children}</body>
     </html>
   );
