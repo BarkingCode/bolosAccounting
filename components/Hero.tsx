@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { ArrowDown } from "lucide-react";
+import SplitText from "./SplitText";
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -53,14 +55,21 @@ export default function Hero() {
             Established 2007 · Toronto, Ontario
           </p>
 
-          <h1
-            className="fade-in mb-6"
-            style={{ transitionDelay: "0.2s" }}
-          >
-            Accounting is not
+          {/* Animated heading via SplitText */}
+          <h1 className="mb-6">
+            <SplitText
+              text="Accounting is not"
+              wordDelay={65}
+              startDelay={200}
+            />
             <br />
-            just{" "}
-            <span className="italic text-burgundy">numbers.</span>
+            {"just "}
+            <SplitText
+              text="numbers."
+              wordDelay={65}
+              startDelay={480}
+              className="italic text-burgundy"
+            />
           </h1>
 
           <p
@@ -92,9 +101,7 @@ export default function Hero() {
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-teal-900 text-white text-sm font-medium tracking-wide rounded-full hover:bg-teal-950 transition-all duration-300"
             >
               Our Services
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-              </svg>
+              <ArrowDown size={16} strokeWidth={1.5} />
             </a>
             <a
               href="#contact"

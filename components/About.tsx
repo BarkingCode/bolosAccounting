@@ -1,6 +1,25 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { Clock, ShieldCheck, Handshake, BarChart3, TrendingUp } from "lucide-react";
+
+const values = [
+  {
+    icon: Handshake,
+    title: "Trust",
+    desc: "Built on 17+ years of honest, consistent service to every client.",
+  },
+  {
+    icon: BarChart3,
+    title: "Accuracy",
+    desc: "Precise, compliant reporting — every number, every time.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Growth",
+    desc: "Your financial clarity is the foundation of your business growth.",
+  },
+];
 
 export default function About() {
   const ref = useRef<HTMLElement>(null);
@@ -47,20 +66,11 @@ export default function About() {
             {/* History */}
             <div className="fade-in" style={{ transitionDelay: "0.2s" }}>
               <div className="flex items-center gap-3 mb-4">
-                <svg
-                  className="w-5 h-5"
-                  style={{ color: "hsl(194,100%,60%)" }}
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
+                <Clock
+                  size={20}
                   strokeWidth={1.5}
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                  />
-                </svg>
+                  style={{ color: "hsl(194,100%,60%)" }}
+                />
                 <h3 className="text-white text-xl">History</h3>
                 <span
                   className="text-xs font-medium px-3 py-1 rounded-full ml-2"
@@ -90,20 +100,11 @@ export default function About() {
             {/* Mission */}
             <div className="fade-in" style={{ transitionDelay: "0.3s" }}>
               <div className="flex items-center gap-3 mb-4">
-                <svg
-                  className="w-5 h-5"
-                  style={{ color: "hsl(348,52%,55%)" }}
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
+                <ShieldCheck
+                  size={20}
                   strokeWidth={1.5}
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-                  />
-                </svg>
+                  style={{ color: "hsl(348,52%,55%)" }}
+                />
                 <h3 className="text-white text-xl">Mission Statement</h3>
               </div>
               <p className="leading-relaxed" style={{ color: "rgba(255,255,255,0.5)" }}>
@@ -112,6 +113,38 @@ export default function About() {
                 reports, financial planning etc. We will never be satisfied
                 until our clients are — because your success is our success.
               </p>
+            </div>
+
+            {/* Divider */}
+            <div
+              className="h-px"
+              style={{ background: "rgba(255,255,255,0.08)" }}
+            />
+
+            {/* Values */}
+            <div className="fade-in" style={{ transitionDelay: "0.4s" }}>
+              <p
+                className="text-xs font-medium tracking-[0.2em] uppercase mb-6"
+                style={{ color: "rgba(255,255,255,0.3)" }}
+              >
+                What We Stand For
+              </p>
+              <div className="grid sm:grid-cols-3 gap-6">
+                {values.map(({ icon: Icon, title, desc }) => (
+                  <div key={title}>
+                    <div
+                      className="inline-flex items-center justify-center w-10 h-10 rounded-lg mb-3"
+                      style={{ background: "rgba(255,255,255,0.06)" }}
+                    >
+                      <Icon size={18} strokeWidth={1.5} style={{ color: "hsl(194,100%,60%)" }} />
+                    </div>
+                    <h4 className="text-white font-semibold text-sm mb-1">{title}</h4>
+                    <p className="text-xs leading-relaxed" style={{ color: "rgba(255,255,255,0.4)" }}>
+                      {desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
