@@ -5,17 +5,27 @@ import About from "@/components/About";
 import Links from "@/components/Links";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import FAQ from "@/components/FAQ";
+import StructuredData from "@/components/StructuredData";
 
 export default function Home() {
   return (
-    <main>
+    <>
+      <StructuredData />
+      {/* Skip-to-content for keyboard/screen-reader users */}
+      <a href="#main-content" className="skip-to-content">
+        Skip to main content
+      </a>
       <Header />
-      <Hero />
-      <Services />
-      <About />
-      <Links />
-      <Contact />
+      <main id="main-content">
+        <Hero />
+        <Services />
+        <About />
+        <FAQ />
+        <Links />
+        <Contact />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

@@ -35,7 +35,7 @@ export default function Header() {
       }`}
     >
       <div className="container-site">
-        <nav className="flex items-center justify-between h-20 md:h-24">
+        <nav role="navigation" aria-label="Main navigation" className="flex items-center justify-between h-20 md:h-24">
           {/* Logo — wide, not square */}
           <a
             href="#home"

@@ -52,7 +52,7 @@
   p {
     line-height: 1.8;
     font-size: 1rem;
-    color: hsl(200, 8%, 45%);
+    color: hsl(200, 10%, 35%);
   }
 }
 
@@ -117,4 +117,55 @@
 ::selection {
   background: hsl(194, 100%, 89%);
   color: hsl(194, 100%, 13%);
+}
+
+/* Focus-visible styles for accessibility */
+:focus-visible {
+  outline: 2px solid hsl(194, 100%, 35%);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Skip-to-content link */
+.skip-to-content {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 9999;
+  padding: 0.75rem 1.5rem;
+  background: hsl(194, 100%, 13%);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 0.5rem 0;
+  transition: top 0.2s;
+}
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .split-word {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .split-word.visible {
+    opacity: 1;
+    transform: none;
+  }
 }

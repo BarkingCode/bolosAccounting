@@ -25,6 +25,15 @@ export default function SplitText({
     const el = ref.current;
     if (!el) return;
 
+    // Respect user's reduced-motion preference — show all words immediately
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) {
+      el.querySelectorAll<HTMLSpanElement>(".split-word").forEach((word) =>
+        word.classList.add("visible")
+      );
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

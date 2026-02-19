@@ -47,7 +47,7 @@ export default function About() {
           <div className="lg:col-span-2">
             <p
               className="fade-in text-sm font-medium tracking-[0.2em] uppercase mb-4"
-              style={{ color: "hsl(194,100%,55%)", opacity: 0.5 }}
+              style={{ color: "hsl(194,80%,70%)" }}
             >
               Our Story
             </p>
@@ -75,14 +75,14 @@ export default function About() {
                 <span
                   className="text-xs font-medium px-3 py-1 rounded-full ml-2"
                   style={{
-                    background: "rgba(255,255,255,0.08)",
-                    color: "rgba(255,255,255,0.5)",
+                    background: "rgba(255,255,255,0.12)",
+                    color: "rgba(255,255,255,0.85)",
                   }}
                 >
                   Est. 2007
                 </span>
               </div>
-              <p className="leading-relaxed" style={{ color: "rgba(255,255,255,0.5)" }}>
+              <p className="leading-relaxed" style={{ color: "rgba(255,255,255,0.82)" }}>
                 Bolos Accounting was established in 2007, and provides
                 Bookkeeping services to small and medium size companies in
                 Ontario, Saskatchewan and Alberta. Bolos Accounting has been
@@ -107,7 +107,7 @@ export default function About() {
                 />
                 <h3 className="text-white text-xl">Mission Statement</h3>
               </div>
-              <p className="leading-relaxed" style={{ color: "rgba(255,255,255,0.5)" }}>
+              <p className="leading-relaxed" style={{ color: "rgba(255,255,255,0.82)" }}>
                 Our policy is to take care of clients&apos; all accounting,
                 bookkeeping, and other financial works such as financial
                 reports, financial planning etc. We will never be satisfied
@@ -125,7 +125,7 @@ export default function About() {
             <div className="fade-in" style={{ transitionDelay: "0.4s" }}>
               <p
                 className="text-xs font-medium tracking-[0.2em] uppercase mb-6"
-                style={{ color: "rgba(255,255,255,0.3)" }}
+                style={{ color: "rgba(255,255,255,0.65)" }}
               >
                 What We Stand For
               </p>
@@ -139,7 +139,7 @@ export default function About() {
                       <Icon size={18} strokeWidth={1.5} style={{ color: "hsl(194,100%,60%)" }} />
                     </div>
                     <h4 className="text-white font-semibold text-sm mb-1">{title}</h4>
-                    <p className="text-xs leading-relaxed" style={{ color: "rgba(255,255,255,0.4)" }}>
+                    <p className="text-xs leading-relaxed" style={{ color: "rgba(255,255,255,0.75)" }}>
                       {desc}
                     </p>
                   </div>

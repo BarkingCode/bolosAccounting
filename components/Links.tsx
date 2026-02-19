@@ -38,14 +38,14 @@ export default function Links() {
     <section id="links" ref={ref} className="section-padding bg-cream">
       <div className="container-site">
         <div className="mb-16">
-          <p className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600/50 mb-4">
+          <p className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600 mb-4">
             Resources
           </p>
           <h2 className="fade-in" style={{ transitionDelay: "0.1s" }}>
             Useful Links
           </h2>
           <p
-            className="fade-in text-teal-800/45 mt-4 max-w-lg"
+            className="fade-in text-teal-800/80 mt-4 max-w-lg"
             style={{ transitionDelay: "0.15s" }}
           >
             Quick access to Canadian government agencies, tax resources, and
@@ -63,7 +63,7 @@ export default function Links() {
               className="fade-in group flex items-center justify-between gap-3 p-4 bg-white rounded-xl border border-teal-100/60 hover:border-teal-200 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-sm"
               style={{ transitionDelay: `${Math.min(i * 0.03, 0.4)}s` }}
             >
-              <span className="text-sm text-teal-800/70 group-hover:text-teal-900 transition-colors leading-snug">
+              <span className="text-sm text-teal-800/85 group-hover:text-teal-900 transition-colors leading-snug">
                 {link.name}
               </span>
               <ExternalLink

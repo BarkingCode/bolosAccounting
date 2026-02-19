@@ -49,14 +49,14 @@ export default function Contact() {
     <section id="contact" ref={ref} className="section-padding bg-white">
       <div className="container-site">
         <div className="mb-16">
-          <p className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600/50 mb-4">
+          <p className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600 mb-4">
             Get in Touch
           </p>
           <h2 className="fade-in" style={{ transitionDelay: "0.1s" }}>
             Contact Us
           </h2>
           <p
-            className="fade-in text-teal-800/45 mt-4 max-w-lg"
+            className="fade-in text-teal-800/80 mt-4 max-w-lg"
             style={{ transitionDelay: "0.15s" }}
           >
             Our dedication and experience would benefit you, your business,
@@ -64,45 +64,47 @@ export default function Contact() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {contactItems.map((item, i) => {
-            const Tag = item.href ? "a" : "div";
-            const Icon = item.icon;
-            const linkProps = item.href
-              ? { href: item.href, target: "_blank" as const, rel: "noopener noreferrer" }
-              : {};
+        <address className="not-italic">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {contactItems.map((item, i) => {
+              const Tag = item.href ? "a" : "div";
+              const Icon = item.icon;
+              const linkProps = item.href
+                ? { href: item.href, target: "_blank" as const, rel: "noopener noreferrer" }
+                : {};
 
-            return (
-              <Tag
-                key={item.label}
-                {...linkProps}
-                className={`fade-in group p-6 rounded-xl border border-teal-100/60 bg-cream/50 hover:bg-cream transition-all duration-300 ${
-                  item.href ? "cursor-pointer hover:-translate-y-1 hover:shadow-sm" : ""
-                }`}
-                style={{ transitionDelay: `${i * 0.08}s` }}
-              >
-                <div className="flex items-center gap-2 mb-3">
-                  <Icon
-                    size={14}
-                    strokeWidth={1.75}
-                    className="text-teal-500/60 flex-shrink-0"
-                  />
-                  <p className="text-xs font-medium tracking-[0.15em] uppercase text-teal-500/60">
-                    {item.label}
+              return (
+                <Tag
+                  key={item.label}
+                  {...linkProps}
+                  className={`fade-in group p-6 rounded-xl border border-teal-100/60 bg-cream/50 hover:bg-cream transition-all duration-300 ${
+                    item.href ? "cursor-pointer hover:-translate-y-1 hover:shadow-sm" : ""
+                  }`}
+                  style={{ transitionDelay: `${i * 0.08}s` }}
+                >
+                  <div className="flex items-center gap-2 mb-3">
+                    <Icon
+                      size={14}
+                      strokeWidth={1.75}
+                      className="text-teal-500/80 flex-shrink-0"
+                    />
+                    <p className="text-xs font-medium tracking-[0.15em] uppercase text-teal-500/80">
+                      {item.label}
+                    </p>
+                  </div>
+                  <p className="text-base font-medium text-teal-900 whitespace-pre-line leading-snug">
+                    {item.value}
                   </p>
-                </div>
-                <p className="text-base font-medium text-teal-900 whitespace-pre-line leading-snug">
-                  {item.value}
-                </p>
-                {item.action && (
-                  <p className="text-sm text-burgundy/60 mt-3 group-hover:text-burgundy transition-colors">
-                    {item.action} &rarr;
-                  </p>
-                )}
-              </Tag>
-            );
-          })}
-        </div>
+                  {item.action && (
+                    <p className="text-sm text-burgundy/80 mt-3 group-hover:text-burgundy transition-colors">
+                      {item.action} &rarr;
+                    </p>
+                  )}
+                </Tag>
+              );
+            })}
+          </div>
+        </address>
       </div>
     </section>
   );

@@ -49,7 +49,7 @@ export default function Hero() {
       <div className="container-site relative z-10">
         <div className="max-w-3xl">
           <p
-            className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600/60 mb-6"
+            className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600 mb-6"
             style={{ transitionDelay: "0.1s" }}
           >
             Established 2007 · Toronto, Ontario
@@ -80,7 +80,7 @@ export default function Hero() {
           </p>
 
           <p
-            className="fade-in text-lg text-teal-800/50 max-w-xl mb-12 leading-relaxed"
+            className="fade-in text-lg text-teal-800/80 max-w-xl mb-12 leading-relaxed"
             style={{ transitionDelay: "0.4s" }}
           >
             Trusted bookkeeping and tax expertise for small and medium-sized
@@ -123,10 +123,10 @@ export default function Hero() {
             { num: "ON & AB", label: "Provinces" },
           ].map((stat) => (
             <div key={stat.label}>
-              <div className="font-display text-4xl font-semibold text-teal-900/15">
+              <div className="font-display text-4xl font-semibold text-teal-900/60">
                 {stat.num}
               </div>
-              <div className="text-xs font-medium tracking-[0.15em] uppercase text-teal-700/30 mt-1">
+              <div className="text-xs font-medium tracking-[0.15em] uppercase text-teal-700/70 mt-1">
                 {stat.label}
               </div>
             </div>

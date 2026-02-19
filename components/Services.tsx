@@ -64,7 +64,7 @@ export default function Services() {
         {/* Header */}
         <div className="mb-20">
           <p
-            className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600/50 mb-4"
+            className="fade-in text-sm font-medium tracking-[0.2em] uppercase text-teal-600 mb-4"
           >
             What We Do
           </p>
@@ -81,7 +81,7 @@ export default function Services() {
               className="fade-in bg-white p-8 md:p-10 group hover:bg-cream transition-colors duration-500"
               style={{ transitionDelay: `${i * 0.06}s` }}
             >
-              <div className="text-xs font-mono text-teal-400/60 mb-4">
+              <div className="text-xs font-mono text-teal-500 mb-4">
                 {String(i + 1).padStart(2, "0")}
               </div>
 
@@ -89,7 +89,7 @@ export default function Services() {
                 {service.title}
               </h3>
 
-              <p className="text-sm text-teal-800/45 leading-relaxed mb-4">
+              <p className="text-sm text-teal-800/80 leading-relaxed mb-4">
                 {service.description}
               </p>
 
@@ -98,7 +98,7 @@ export default function Services() {
                   {service.items.map((item) => (
                     <li
                       key={item}
-                      className="text-sm text-teal-700/50 flex items-start gap-2"
+                      className="text-sm text-teal-700/80 flex items-start gap-2"
                     >
                       <span className="w-1 h-1 rounded-full bg-burgundy/40 mt-2 flex-shrink-0" />
                       {item}
